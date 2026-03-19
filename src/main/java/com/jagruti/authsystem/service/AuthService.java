@@ -1,5 +1,7 @@
 package com.jagruti.authsystem.service;
 
+import java.util.List;
+
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
@@ -57,4 +59,9 @@ public class AuthService {
                 .role(user.getRole().name())
                 .build();
     }
+    // ✅ ADD HERE
+    public List<User> getAllUsers() {
+        return userRepository.findAll();
+    }
+    
 }
